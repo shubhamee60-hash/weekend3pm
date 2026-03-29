@@ -16,7 +16,7 @@ class Enter_account_page(BasePage):
 
     def enter_D_O_B(self,day,month,year):
         self.send_keys(self.locators.Day,day)
-        self.send_keys(self.locators.Month,month)
+        self.send_keys(self.locators.Month,month)i
         self.send_keys(self.locators.Year,year)
 
     def click_on_newsletter_check_box(self):
