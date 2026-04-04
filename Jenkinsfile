@@ -32,5 +32,5 @@ pipeline {
             archiveArtifacts artifacts: 'report.html'
         }
     }
-    .
+
 }
